@@ -1,6 +1,8 @@
 # Movie Pulse
 
 A modern, full-stack movie discovery and social networking platform that combines the power of The Movie Database (TMDB) with social features, enabling users to discover movies, build personal collections, and engage with a community of movie enthusiasts.
+### 🎬 Live Site  
+👉 [Movie Pulse](https://movieprojectskgcode-front.vercel.app/)
 
 ![React](https://img.shields.io/badge/React-19.1.1-blue)
 ![Node.js](https://img.shields.io/badge/Node.js-Express-green)
